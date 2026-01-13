@@ -1,0 +1,11 @@
+# Data Engineering .gitignore
+*.pyc
+__pycache__/
+.ipynb_checkpoints/
+data/
+*.parquet
+*.csv
+*.json
+secrets/
+.env
+*.pem
